@@ -1,0 +1,1596 @@
+{
+  "note": "These findings existed when the design law was adopted in this repository. They are a WORK QUEUE, not a clearance and not a naming. A naming has an owner, a reason, an anchor and an expiry; this file has none of those. Every entry stays here until it is fixed, or until STYLE.md names the choice on purpose (owner, reason, anchor, expiry). The gate does not fail on these, and it does fail on anything new. The key is the rule and the file, not the line: a line moves when the file is edited, and a queue that empties itself when the code shifts is not a queue.",
+  "created": "2026-12-04",
+  "tool": "non-slop",
+  "entries": [
+    {
+      "key": "accent-border-card@archive/frames-attempt/main.css",
+      "rule": "accent-border-card",
+      "file": "archive/frames-attempt/main.css",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "dark-command-centre",
+      "rule": "dark-command-centre",
+      "file": "archive/old-site/index.html",
+      "severity": "P1",
+      "scope": "project"
+    },
+    {
+      "key": "default-font@archive/old-site/404.html",
+      "rule": "default-font",
+      "file": "archive/old-site/404.html",
+      "severity": "P1",
+      "scope": "file"
+    },
+    {
+      "key": "default-font@archive/old-site/assets/css/main.css",
+      "rule": "default-font",
+      "file": "archive/old-site/assets/css/main.css",
+      "severity": "P1",
+      "scope": "file"
+    },
+    {
+      "key": "default-font@archive/old-site/corpus/index.html",
+      "rule": "default-font",
+      "file": "archive/old-site/corpus/index.html",
+      "severity": "P1",
+      "scope": "file"
+    },
+    {
+      "key": "default-font@archive/old-site/day/001/index.html",
+      "rule": "default-font",
+      "file": "archive/old-site/day/001/index.html",
+      "severity": "P1",
+      "scope": "file"
+    },
+    {
+      "key": "default-font@archive/old-site/day/002/index.html",
+      "rule": "default-font",
+      "file": "archive/old-site/day/002/index.html",
+      "severity": "P1",
+      "scope": "file"
+    },
+    {
+      "key": "default-font@archive/old-site/day/003/index.html",
+      "rule": "default-font",
+      "file": "archive/old-site/day/003/index.html",
+      "severity": "P1",
+      "scope": "file"
+    },
+    {
+      "key": "default-font@archive/old-site/game/index.html",
+      "rule": "default-font",
+      "file": "archive/old-site/game/index.html",
+      "severity": "P1",
+      "scope": "file"
+    },
+    {
+      "key": "default-font@archive/old-site/lexicon/index.html",
+      "rule": "default-font",
+      "file": "archive/old-site/lexicon/index.html",
+      "severity": "P1",
+      "scope": "file"
+    },
+    {
+      "key": "default-font@archive/old-site/map/index.html",
+      "rule": "default-font",
+      "file": "archive/old-site/map/index.html",
+      "severity": "P1",
+      "scope": "file"
+    },
+    {
+      "key": "default-font@archive/old-site/method/index.html",
+      "rule": "default-font",
+      "file": "archive/old-site/method/index.html",
+      "severity": "P1",
+      "scope": "file"
+    },
+    {
+      "key": "default-font@archive/old-site/notes/index.html",
+      "rule": "default-font",
+      "file": "archive/old-site/notes/index.html",
+      "severity": "P1",
+      "scope": "file"
+    },
+    {
+      "key": "default-font@archive/old-site/subject/index.html",
+      "rule": "default-font",
+      "file": "archive/old-site/subject/index.html",
+      "severity": "P1",
+      "scope": "file"
+    },
+    {
+      "key": "default-font@archive/old-site/voices/index.html",
+      "rule": "default-font",
+      "file": "archive/old-site/voices/index.html",
+      "severity": "P1",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/frames-attempt/main.css",
+      "rule": "eyebrow-caps",
+      "file": "archive/frames-attempt/main.css",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/404.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/404.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/archive/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/archive/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/assets/css/main.css",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/assets/css/main.css",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/bot/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/bot/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/chronos/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/chronos/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/corpus/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/corpus/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/day/001/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/day/001/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/day/002/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/day/002/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/day/003/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/day/003/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/game/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/game/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/lexicon/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/lexicon/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/map/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/map/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/method/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/method/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/notes/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/notes/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/subject/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/subject/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@archive/old-site/voices/index.html",
+      "rule": "eyebrow-caps",
+      "file": "archive/old-site/voices/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@site/assets/css/convenience.css",
+      "rule": "eyebrow-caps",
+      "file": "site/assets/css/convenience.css",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@site/assets/css/surface.css",
+      "rule": "eyebrow-caps",
+      "file": "site/assets/css/surface.css",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@site/assets/css/workshop.css",
+      "rule": "eyebrow-caps",
+      "file": "site/assets/css/workshop.css",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@site/atlas/index.html",
+      "rule": "eyebrow-caps",
+      "file": "site/atlas/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@site/day/001/index.html",
+      "rule": "eyebrow-caps",
+      "file": "site/day/001/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@site/day/002/index.html",
+      "rule": "eyebrow-caps",
+      "file": "site/day/002/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@site/day/003/index.html",
+      "rule": "eyebrow-caps",
+      "file": "site/day/003/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@site/day/055/index.html",
+      "rule": "eyebrow-caps",
+      "file": "site/day/055/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@site/day/071/index.html",
+      "rule": "eyebrow-caps",
+      "file": "site/day/071/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@site/day/072/index.html",
+      "rule": "eyebrow-caps",
+      "file": "site/day/072/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@site/index.html",
+      "rule": "eyebrow-caps",
+      "file": "site/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@site/layers/index.html",
+      "rule": "eyebrow-caps",
+      "file": "site/layers/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "eyebrow-caps@site/trailer/index.html",
+      "rule": "eyebrow-caps",
+      "file": "site/trailer/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-001/suwan-panit-shop-frontage.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-001/suwan-panit-shop-frontage.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-001/suwan-panit-shop-registration.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-001/suwan-panit-shop-registration.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-002/father-ashes-site-windows-xp-hill.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-002/father-ashes-site-windows-xp-hill.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-002/paolo-the-pug-2008-2013.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-002/paolo-the-pug-2008-2013.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-002/paternal-grandfather-funeral-2020.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-002/paternal-grandfather-funeral-2020.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/1980s-family-portrait-young-parents-two-sons.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/1980s-family-portrait-young-parents-two-sons.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/2006-11-03-non-tokyo-night-street.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/2006-11-03-non-tokyo-night-street.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/2006-11-japan-album-thumbnail-grid.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/2006-11-japan-album-thumbnail-grid.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/2006-11-japan-non-crashed-hotel-bed.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/2006-11-japan-non-crashed-hotel-bed.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/2006-11-japan-tokyo-friend-bar-0127am.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/2006-11-japan-tokyo-friend-bar-0127am.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/2006-11-japan-with-father-bench.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/2006-11-japan-with-father-bench.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/2006-11-japan-with-father-temple.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/2006-11-japan-with-father-temple.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/2006-11-japan-with-kengo-kuma.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/2006-11-japan-with-kengo-kuma.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/father-and-mother-at-mit-great-dome-final-visit.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/father-and-mother-at-mit-great-dome-final-visit.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/father-and-non-statue-of-liberty-nyc.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/father-and-non-statue-of-liberty-nyc.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/father-at-government-planning-meeting.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/father-at-government-planning-meeting.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/father-official-portrait-civil-servant-uniform.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/father-official-portrait-civil-servant-uniform.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/father-with-agong-and-ama.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/father-with-agong-and-ama.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/father-with-foreign-dignitary-reception.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/father-with-foreign-dignitary-reception.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/day-003/non-with-friends-school-era.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/day-003/non-with-friends-school-era.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/suwan-panit-shop-frontage.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/suwan-panit-shop-frontage.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/artifacts/suwan-panit-shop-registration.png",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/artifacts/suwan-panit-shop-registration.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/photos/559561783.763362.jpg",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/photos/559561783.763362.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/photos/IMG_0962.JPG",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/photos/IMG_0962.JPG",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/photos/IMG_0976.JPG",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/photos/IMG_0976.JPG",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/photos/Sikiew2.JPG",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/photos/Sikiew2.JPG",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@archive/old-site/assets/photos/Sikiew3.JPG",
+      "rule": "heavy-image",
+      "file": "archive/old-site/assets/photos/Sikiew3.JPG",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-001/artifacts/suwan-panit-shop-frontage.png",
+      "rule": "heavy-image",
+      "file": "diary/day-001/artifacts/suwan-panit-shop-frontage.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-001/artifacts/suwan-panit-shop-registration.png",
+      "rule": "heavy-image",
+      "file": "diary/day-001/artifacts/suwan-panit-shop-registration.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-002/artifacts/father-ashes-site-windows-xp-hill.png",
+      "rule": "heavy-image",
+      "file": "diary/day-002/artifacts/father-ashes-site-windows-xp-hill.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-002/artifacts/paolo-the-pug-2008-2013.png",
+      "rule": "heavy-image",
+      "file": "diary/day-002/artifacts/paolo-the-pug-2008-2013.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-002/artifacts/paternal-grandfather-funeral-2020.png",
+      "rule": "heavy-image",
+      "file": "diary/day-002/artifacts/paternal-grandfather-funeral-2020.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/1980s-family-portrait-young-parents-two-sons.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/1980s-family-portrait-young-parents-two-sons.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/2006-11-03-non-tokyo-night-street.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/2006-11-03-non-tokyo-night-street.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/2006-11-japan-album-thumbnail-grid.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/2006-11-japan-album-thumbnail-grid.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/2006-11-japan-non-crashed-hotel-bed.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/2006-11-japan-non-crashed-hotel-bed.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/2006-11-japan-tokyo-friend-bar-0127am.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/2006-11-japan-tokyo-friend-bar-0127am.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/2006-11-japan-with-father-bench.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/2006-11-japan-with-father-bench.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/2006-11-japan-with-father-temple.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/2006-11-japan-with-father-temple.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/2006-11-japan-with-kengo-kuma.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/2006-11-japan-with-kengo-kuma.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/father-and-mother-at-mit-great-dome-final-visit.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/father-and-mother-at-mit-great-dome-final-visit.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/father-and-non-statue-of-liberty-nyc.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/father-and-non-statue-of-liberty-nyc.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/father-at-government-planning-meeting.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/father-at-government-planning-meeting.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/father-official-portrait-civil-servant-uniform.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/father-official-portrait-civil-servant-uniform.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/father-with-agong-and-ama.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/father-with-agong-and-ama.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/father-with-foreign-dignitary-reception.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/father-with-foreign-dignitary-reception.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-003/artifacts/non-with-friends-school-era.png",
+      "rule": "heavy-image",
+      "file": "diary/day-003/artifacts/non-with-friends-school-era.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-055/artifacts/krakow-house-party-2018.png",
+      "rule": "heavy-image",
+      "file": "diary/day-055/artifacts/krakow-house-party-2018.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@diary/day-072/artifacts/2026-05-27-chula-vice-rector-meeting-photo-b711e3d7.jpg",
+      "rule": "heavy-image",
+      "file": "diary/day-072/artifacts/2026-05-27-chula-vice-rector-meeting-photo-b711e3d7.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@docs/hero-banner.png",
+      "rule": "heavy-image",
+      "file": "docs/hero-banner.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@public/Gemini/ChatGPT Image Jun 5, 2026, 03_25_38 PM.png",
+      "rule": "heavy-image",
+      "file": "public/Gemini/ChatGPT Image Jun 5, 2026, 03_25_38 PM.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@public/Gemini/ChatGPT Image Jun 7, 2026, 04_26_26 AM.png",
+      "rule": "heavy-image",
+      "file": "public/Gemini/ChatGPT Image Jun 7, 2026, 04_26_26 AM.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@public/Gemini/ChatGPT Image Jun 7, 2026, 04_27_12 AM.png",
+      "rule": "heavy-image",
+      "file": "public/Gemini/ChatGPT Image Jun 7, 2026, 04_27_12 AM.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@public/Gemini/ChatGPT Image Jun 7, 2026, 05_25_21 PM.png",
+      "rule": "heavy-image",
+      "file": "public/Gemini/ChatGPT Image Jun 7, 2026, 05_25_21 PM.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@public/Gemini/ChatGPT Image Jun 9, 2026, 10_35_49 AM.png",
+      "rule": "heavy-image",
+      "file": "public/Gemini/ChatGPT Image Jun 9, 2026, 10_35_49 AM.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@public/Michael Friedl/ChatGPT Image May 13, 2026, 01_35_09 AM.png",
+      "rule": "heavy-image",
+      "file": "public/Michael Friedl/ChatGPT Image May 13, 2026, 01_35_09 AM.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@public/Michael Friedl/ChatGPT Image May 13, 2026, 01_58_01 AM.png",
+      "rule": "heavy-image",
+      "file": "public/Michael Friedl/ChatGPT Image May 13, 2026, 01_58_01 AM.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/dao-inputs/2026-06-20/wood-and-gold-drowning-parable-bronze-relief.png",
+      "rule": "heavy-image",
+      "file": "resources/dao-inputs/2026-06-20/wood-and-gold-drowning-parable-bronze-relief.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/horizon-inputs/2026-06-20/12-whos-suing-whom-in-ai-informationisbeautiful.png",
+      "rule": "heavy-image",
+      "file": "resources/horizon-inputs/2026-06-20/12-whos-suing-whom-in-ai-informationisbeautiful.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/horizon-inputs/2026-06-20/13-top-5-chatgpt-prompt-formats.png",
+      "rule": "heavy-image",
+      "file": "resources/horizon-inputs/2026-06-20/13-top-5-chatgpt-prompt-formats.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/horizon-inputs/2026-06-20/14-four-tier-ai-adoption-train-metaphor.png",
+      "rule": "heavy-image",
+      "file": "resources/horizon-inputs/2026-06-20/14-four-tier-ai-adoption-train-metaphor.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/horizon-inputs/2026-06-20/15-scams-442b-worldwide-mastercard-gasa.png",
+      "rule": "heavy-image",
+      "file": "resources/horizon-inputs/2026-06-20/15-scams-442b-worldwide-mastercard-gasa.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/horizon-inputs/2026-06-20/15-scams-71pct-financial-loss-mastercard.png",
+      "rule": "heavy-image",
+      "file": "resources/horizon-inputs/2026-06-20/15-scams-71pct-financial-loss-mastercard.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/horizon-inputs/2026-06-20/15-scams-80pct-targeted-29pct-engaged-mastercard.png",
+      "rule": "heavy-image",
+      "file": "resources/horizon-inputs/2026-06-20/15-scams-80pct-targeted-29pct-engaged-mastercard.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/horizon-inputs/2026-06-20/16-chatgpt-prompt-writing-formulas-full-taxonomy.png",
+      "rule": "heavy-image",
+      "file": "resources/horizon-inputs/2026-06-20/16-chatgpt-prompt-writing-formulas-full-taxonomy.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/horizon-inputs/2026-06-20/17-100-chatgpt-use-cases-catalog.png",
+      "rule": "heavy-image",
+      "file": "resources/horizon-inputs/2026-06-20/17-100-chatgpt-use-cases-catalog.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/horizon-inputs/2026-06-20/31-apple-jb-rules-for-success-2004-badge.png",
+      "rule": "heavy-image",
+      "file": "resources/horizon-inputs/2026-06-20/31-apple-jb-rules-for-success-2004-badge.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/horizon-inputs/2026-06-20/32-anthropic-fable-prompting-guide-2026.png",
+      "rule": "heavy-image",
+      "file": "resources/horizon-inputs/2026-06-20/32-anthropic-fable-prompting-guide-2026.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/horizon-inputs/2026-06-20/38-raghub-rag-frameworks-directory.png",
+      "rule": "heavy-image",
+      "file": "resources/horizon-inputs/2026-06-20/38-raghub-rag-frameworks-directory.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/horizon-inputs/2026-06-20/42-ai-mastery-top-12-github-repos.png",
+      "rule": "heavy-image",
+      "file": "resources/horizon-inputs/2026-06-20/42-ai-mastery-top-12-github-repos.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/slic-inputs/2026-06-20/europe-biggest-economic-centers-voronoi-2026.png",
+      "rule": "heavy-image",
+      "file": "resources/slic-inputs/2026-06-20/europe-biggest-economic-centers-voronoi-2026.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/slic-inputs/2026-06-20/hours-to-earn-1000-usd-oecd-2023-voronoi.png",
+      "rule": "heavy-image",
+      "file": "resources/slic-inputs/2026-06-20/hours-to-earn-1000-usd-oecd-2023-voronoi.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/slic-inputs/2026-06-20/most-billionaires-by-city-2026-voronoi-visualcapitalist.png",
+      "rule": "heavy-image",
+      "file": "resources/slic-inputs/2026-06-20/most-billionaires-by-city-2026-voronoi-visualcapitalist.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@resources/workflow-inputs/2026-06-20/matt-swulinski-teach-dont-silently-fix.png",
+      "rule": "heavy-image",
+      "file": "resources/workflow-inputs/2026-06-20/matt-swulinski-teach-dont-silently-fix.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/artifacts/agong-ama.png",
+      "rule": "heavy-image",
+      "file": "site/assets/artifacts/agong-ama.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/artifacts/family-1980s.png",
+      "rule": "heavy-image",
+      "file": "site/assets/artifacts/family-1980s.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/artifacts/father-portrait.png",
+      "rule": "heavy-image",
+      "file": "site/assets/artifacts/father-portrait.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/artifacts/japan-father-bench.png",
+      "rule": "heavy-image",
+      "file": "site/assets/artifacts/japan-father-bench.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/artifacts/kengo-kuma.png",
+      "rule": "heavy-image",
+      "file": "site/assets/artifacts/kengo-kuma.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/artifacts/mit-great-dome.png",
+      "rule": "heavy-image",
+      "file": "site/assets/artifacts/mit-great-dome.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/artifacts/paolo.png",
+      "rule": "heavy-image",
+      "file": "site/assets/artifacts/paolo.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/artifacts/shop-frontage.png",
+      "rule": "heavy-image",
+      "file": "site/assets/artifacts/shop-frontage.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/artifacts/shop-registration.png",
+      "rule": "heavy-image",
+      "file": "site/assets/artifacts/shop-registration.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/artifacts/tokyo-night-2006.png",
+      "rule": "heavy-image",
+      "file": "site/assets/artifacts/tokyo-night-2006.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/artworks/caravaggio-thomas.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/artworks/caravaggio-thomas.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/artworks/goya-sleep-of-reason.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/artworks/goya-sleep-of-reason.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/artworks/hiroshige-rain.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/artworks/hiroshige-rain.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch1-arc.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch1-arc.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch1-sim.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch1-sim.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch10-arc.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch10-arc.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch10-sim.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch10-sim.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch2-arc.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch2-arc.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch2-sim.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch2-sim.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch3-arc.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch3-arc.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch3-sim.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch3-sim.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch4-arc.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch4-arc.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch4-sim.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch4-sim.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch5-arc.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch5-arc.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch5-sim.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch5-sim.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch6-arc.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch6-arc.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch6-sim.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch6-sim.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch7-arc.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch7-arc.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch7-sim.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch7-sim.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch8-arc.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch8-arc.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch8-sim.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch8-sim.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch9-arc.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch9-arc.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/illustrations/ch9-sim.jpg",
+      "rule": "heavy-image",
+      "file": "site/assets/illustrations/ch9-sim.jpg",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/trailer/plates/01-chamber.png",
+      "rule": "heavy-image",
+      "file": "site/assets/trailer/plates/01-chamber.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/trailer/plates/02-pui-console.png",
+      "rule": "heavy-image",
+      "file": "site/assets/trailer/plates/02-pui-console.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/trailer/plates/03-window-2am.png",
+      "rule": "heavy-image",
+      "file": "site/assets/trailer/plates/03-window-2am.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/trailer/plates/04-two-eggs.png",
+      "rule": "heavy-image",
+      "file": "site/assets/trailer/plates/04-two-eggs.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/trailer/plates/05-dental-glimpse.png",
+      "rule": "heavy-image",
+      "file": "site/assets/trailer/plates/05-dental-glimpse.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/trailer/plates/07-bicycle-rain.png",
+      "rule": "heavy-image",
+      "file": "site/assets/trailer/plates/07-bicycle-rain.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/assets/trailer/plates/08-hands-railing.png",
+      "rule": "heavy-image",
+      "file": "site/assets/trailer/plates/08-hands-railing.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_2026_ch_1_1781079517397.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_2026_ch_1_1781079517397.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_2026_ch_2_1781079528043.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_2026_ch_2_1781079528043.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_2026_ch_3_1781079539258.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_2026_ch_3_1781079539258.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_2026_ch_4_1781079550244.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_2026_ch_4_1781079550244.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_2026_ch_5_1781079560415.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_2026_ch_5_1781079560415.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_2026_ch_6_1781079593537.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_2026_ch_6_1781079593537.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_3026_entry_1_1781079378826.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_3026_entry_1_1781079378826.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_3026_entry_2_1781079389415.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_3026_entry_2_1781079389415.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_3026_entry_3_1781079401431.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_3026_entry_3_1781079401431.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_3026_entry_4_1781079412339.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_3026_entry_4_1781079412339.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_3026_entry_5_1781079422800.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_3026_entry_5_1781079422800.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_3026_entry_6_1781079448221.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_3026_entry_6_1781079448221.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_3026_entry_7_1781079460087.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_3026_entry_7_1781079460087.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_3026_entry_9_1781079481830.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_3026_entry_9_1781079481830.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_v3_2026_ch_1_1781153221746.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_v3_2026_ch_1_1781153221746.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_v3_2026_ch_10_1781153496934.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_v3_2026_ch_10_1781153496934.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_v3_2026_ch_2_1781153239197.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_v3_2026_ch_2_1781153239197.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_v3_2026_ch_3_1781153252425.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_v3_2026_ch_3_1781153252425.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_v3_2026_ch_4_1781153264041.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_v3_2026_ch_4_1781153264041.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_v3_2026_ch_5_1781153333416.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_v3_2026_ch_5_1781153333416.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_v3_2026_ch_6_1781153350094.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_v3_2026_ch_6_1781153350094.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_v3_2026_ch_7_1781153366240.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_v3_2026_ch_7_1781153366240.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_v3_2026_ch_8_1781153381154.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_v3_2026_ch_8_1781153381154.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/img_v3_2026_ch_9_1781153394331.png",
+      "rule": "heavy-image",
+      "file": "site/images/img_v3_2026_ch_9_1781153394331.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/v5_2026_ch_1.png",
+      "rule": "heavy-image",
+      "file": "site/images/v5_2026_ch_1.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/v5_2026_ch_10.png",
+      "rule": "heavy-image",
+      "file": "site/images/v5_2026_ch_10.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/v5_2026_ch_2.png",
+      "rule": "heavy-image",
+      "file": "site/images/v5_2026_ch_2.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/v5_2026_ch_3.png",
+      "rule": "heavy-image",
+      "file": "site/images/v5_2026_ch_3.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/v5_2026_ch_4.png",
+      "rule": "heavy-image",
+      "file": "site/images/v5_2026_ch_4.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/v5_2026_ch_5.png",
+      "rule": "heavy-image",
+      "file": "site/images/v5_2026_ch_5.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/v5_2026_ch_6.png",
+      "rule": "heavy-image",
+      "file": "site/images/v5_2026_ch_6.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/v5_2026_ch_7.png",
+      "rule": "heavy-image",
+      "file": "site/images/v5_2026_ch_7.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/v5_2026_ch_8.png",
+      "rule": "heavy-image",
+      "file": "site/images/v5_2026_ch_8.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "heavy-image@site/images/v5_2026_ch_9.png",
+      "rule": "heavy-image",
+      "file": "site/images/v5_2026_ch_9.png",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "html-lang@novel/THE-CONVENIENCE.html",
+      "rule": "html-lang",
+      "file": "novel/THE-CONVENIENCE.html",
+      "severity": "P1",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@archive/old-site/day/001/index.html",
+      "rule": "lang-th",
+      "file": "archive/old-site/day/001/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@archive/old-site/day/002/index.html",
+      "rule": "lang-th",
+      "file": "archive/old-site/day/002/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@archive/old-site/day/003/index.html",
+      "rule": "lang-th",
+      "file": "archive/old-site/day/003/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@archive/old-site/subject/index.html",
+      "rule": "lang-th",
+      "file": "archive/old-site/subject/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@novel/THE-CONVENIENCE.html",
+      "rule": "lang-th",
+      "file": "novel/THE-CONVENIENCE.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/1/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/1/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/10/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/10/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/11/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/11/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/12/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/12/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/13/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/13/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/14/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/14/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/15/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/15/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/16/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/16/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/17/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/17/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/18/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/18/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/19/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/19/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/2/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/2/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/3/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/3/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/4/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/4/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/5/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/5/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/6/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/6/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/8/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/8/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/convenience/read/9/index.html",
+      "rule": "lang-th",
+      "file": "site/convenience/read/9/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/day/001/index.html",
+      "rule": "lang-th",
+      "file": "site/day/001/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/day/002/index.html",
+      "rule": "lang-th",
+      "file": "site/day/002/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/day/003/index.html",
+      "rule": "lang-th",
+      "file": "site/day/003/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-th@site/day/072/index.html",
+      "rule": "lang-th",
+      "file": "site/day/072/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "lang-zh@site/day/001/index.html",
+      "rule": "lang-zh",
+      "file": "site/day/001/index.html",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "safe-area-missing",
+      "rule": "safe-area-missing",
+      "file": "site/trailer/index.html",
+      "severity": "P1",
+      "scope": "project"
+    },
+    {
+      "key": "type-scale@site/assets/css/convenience.css",
+      "rule": "type-scale",
+      "file": "site/assets/css/convenience.css",
+      "severity": "P2",
+      "scope": "file"
+    },
+    {
+      "key": "viewport@novel/THE-CONVENIENCE.html",
+      "rule": "viewport",
+      "file": "novel/THE-CONVENIENCE.html",
+      "severity": "P1",
+      "scope": "file"
+    }
+  ]
+}
